@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="access-screen">
+    <h1>AR NOTES</h1>
+    <p>Enter your access code to continue.</p>
+    <input type="password" id="access-code" placeholder="Access Code">
+    <button onclick="activateDevice()">Continue</button>
+    <p id="access-error"></p>
+  </div>
+
+  <div id="website" style="display:none">
+    <header>
+      <div class="logo">AR NOTES</div>
+      <p>Clear. Complete. Attractive.</p>
+    </header>
+
+    <main>
+      <h1>@arnotes</h1>
+      <p class="subtitle">Choose a subject to explore notes.</p>
+      <section id="subjects" class="subject-grid"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
