@@ -1,5 +1,5 @@
 // ACCESS SYSTEM
-const VALID_CODE = "SH2356";
+const VALID_CODE = "AN2356";
 
 function activateDevice() {
   const code = document.getElementById("access-code").value.trim();
